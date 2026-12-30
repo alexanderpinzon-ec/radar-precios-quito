@@ -20,10 +20,10 @@ Comparo los precios que publican las tiendas web de 13 cadenas de Quito: superme
 
 | La misma compra | Más barata | Más cara | Diferencia |
 |---|---|---|---|
-| Supermercados (20 productos iguales) | Akí · $49.83 | Tía · $54.88 | 10% más |
+| Supermercados (20 productos iguales) | Akí · $50.10 | Tía · $54.90 | 10% más |
 | Medicamentos (20 productos iguales) | Medicity · $307.41 | Fybeca · $328.94 | 7% más |
 | Dermocosmética (18 productos iguales) | Wellderma · $614.99 | Arcamia · $693.67 | 13% más |
-| Dermocosmética por tipo de tienda (86 productos) | Tienda especializada · $2,116 | Supermercado · $2,515 | 19% más |
+| Dermocosmética por tipo de tienda (14 productos) | Tienda especializada · $398 | Supermercado · $448 | 13% más |
 <!-- /hoy -->
 
 ## Lo que encontré
@@ -33,18 +33,18 @@ Comparo los precios que publican las tiendas web de 13 cadenas de Quito: superme
 | Supermaxi ofrece **cinco productos de mascota por cada uno de bebé**, y tiene más ropa para mascota (213 prendas) que tipos de pañal (35). Mi Comisariato hace lo contrario: dos de bebé por cada uno de mascota. | Tiendas web, 29 de diciembre |
 | En una misma cadena, **el local casi no cambia el precio**. En Supermaxi, 8 de cada 100 productos cambian entre locales, y la compra completa cuesta lo mismo en Cumbayá que en la Eloy Alfaro. | 5 locales, 28 de diciembre |
 | Los mismos protectores solares cuestan **19% menos en la farmacia** que en el supermercado. Con chocolates y galletas pasa lo contrario: 29% más en la farmacia. | 305 productos |
-| La misma crema se vende en tres tipos de tienda, y la **tienda especializada** es la más barata: por los mismos productos, la farmacia cobra 7% más y el supermercado, 19% más. Depende de la marca: Isdin sale mejor en la tienda especializada, Nivea en la farmacia y Neutrogena en el supermercado. | 86 productos que venden los tres |
+| La misma crema se vende en tres tipos de tienda, y la **tienda especializada** es la más barata: le siguen la farmacia y, al final, el supermercado. Pero depende de la marca: Isdin sale mejor en la tienda especializada, Nivea en la farmacia y Neutrogena en el supermercado. | Los mismos productos en los tres tipos de tienda, 29 de diciembre |
 | De 176 productos que venden cuatro empresas o más, **ninguno tiene un solo precio**. | 176 productos, 29 de diciembre |
 
 ## Infografías
 
 <!-- infografias -->
-| | | |
-|:-:|:-:|:-:|
-| [![Dónde conviene comprar](imagenes/infografia_general.jpg)](docs/infografias/general.png) | [![Supermercados](imagenes/infografia_supermercados.jpg)](docs/infografias/supermercados.png) | [![Medicamentos](imagenes/infografia_farmacias.jpg)](docs/infografias/farmacias.png) |
-| Dónde conviene comprar | Supermercados | Medicamentos |
-| [![Dermocosmética](imagenes/infografia_belleza.jpg)](docs/infografias/belleza.png) |  |  |
-| Dermocosmética |  |  |
+| | |
+|:-:|:-:|
+| [![Dónde conviene comprar](imagenes/infografia_general.jpg)](docs/infografias/general.png) | [![Supermercados](imagenes/infografia_supermercados.jpg)](docs/infografias/supermercados.png) |
+| Dónde conviene comprar | Supermercados |
+| [![Medicamentos](imagenes/infografia_farmacias.jpg)](docs/infografias/farmacias.png) | [![Dermocosmética](imagenes/infografia_belleza.jpg)](docs/infografias/belleza.png) |
+| Medicamentos | Dermocosmética |
 <!-- /infografias -->
 
 ## Ten en cuenta
