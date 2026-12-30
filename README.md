@@ -20,9 +20,9 @@ Comparo los precios que publican las tiendas web de 13 cadenas de Quito: superme
 
 | La misma compra | Más barata | Más cara | Diferencia |
 |---|---|---|---|
-| Supermercados (20 productos iguales) | Akí · $45.54 | Tía · $50.74 | 11% más |
-| Medicamentos (20 productos iguales) | Medicity · $288.35 | Pharmacys · $313.63 | 9% más |
-| Dermocosmética (18 productos iguales) | Wellderma · $618.50 | Arcamia · $690.10 | 12% más |
+| Supermercados (20 productos iguales) | Akí · $49.83 | Tía · $54.88 | 10% más |
+| Medicamentos (20 productos iguales) | Medicity · $307.41 | Fybeca · $328.94 | 7% más |
+| Dermocosmética (18 productos iguales) | Wellderma · $614.99 | Arcamia · $693.67 | 13% más |
 | Dermocosmética por tipo de tienda (86 productos) | Tienda especializada · $2,116 | Supermercado · $2,515 | 19% más |
 <!-- /hoy -->
 
