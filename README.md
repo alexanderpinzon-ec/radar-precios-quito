@@ -11,19 +11,19 @@ Comparo los precios que publican las tiendas web de 13 cadenas de Quito: superme
 | Supermercados | Megamaxi, Supermaxi, Akí, Mi Comisariato, Coral y Tía |
 | Farmacias | Medicity, Fybeca y Pharmacys |
 | Dermocosmética | Wellderma, Arcamia, Dipaso y La Farma, comparadas con las farmacias y los supermercados que venden lo mismo |
-| Historial | del 11 de diciembre de 2026 al <!-- hasta -->29 de diciembre de 2026<!-- /hasta --> |
+| Historial | del 11 de diciembre de 2026 al <!-- hasta -->1 de enero de 2027<!-- /hasta --> |
 
 ## Última actualización
 
 <!-- hoy -->
-**Precios del 29 de diciembre de 2026**
+**Precios del 1 de enero de 2027**
 
 | La misma compra | Más barata | Más cara | Diferencia |
 |---|---|---|---|
-| Supermercados (20 productos iguales) | Akí · $50.10 | Tía · $54.90 | 10% más |
-| Medicamentos (20 productos iguales) | Medicity · $307.41 | Fybeca · $328.94 | 7% más |
-| Dermocosmética (18 productos iguales) | Wellderma · $614.99 | Arcamia · $693.67 | 13% más |
-| Dermocosmética por tipo de tienda (14 productos) | Tienda especializada · $398 | Supermercado · $448 | 13% más |
+| Supermercados (43 productos iguales) | Mi Comisariato · $86.80 | Tía · $92.92 | 7% más |
+| Medicamentos (100 medicinas iguales) | Medicity · $1,769.02 | Pharmacys · $1,924.09 | 9% más |
+| Dermocosmética (27 productos iguales) | Wellderma · $941.40 | Medicity · $1,032.01 | 10% más |
+| Dermocosmética por tipo de tienda (14 productos) | Tienda especializada · $461 | Supermercado · $533 | 16% más |
 <!-- /hoy -->
 
 ## Lo que encontré
